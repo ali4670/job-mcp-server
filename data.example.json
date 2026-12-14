@@ -1,0 +1,15 @@
+{
+  "resume": "",
+  "jobs": [
+    {
+      "id": "6f1c2a7e-0000-0000-0000-000000000000",
+      "company": "Acme",
+      "title": "Backend Engineer",
+      "description": "Python, Docker, PostgreSQL, REST APIs, CI/CD.",
+      "url": "https://acme.com/jobs/1",
+      "status": "saved"
+    }
+  ],
+  "tailored_resumes": [],
+  "drafts": []
+}
